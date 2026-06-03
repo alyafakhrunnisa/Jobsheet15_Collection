@@ -30,5 +30,6 @@ public class StackDemo02 {
         System.out.println(books);
 
         int posisi = books.search(book1);
+        System.out.println("Posisi book1 dari top: " + posisi + " Judul: " + book1.title);
     }   
 }
